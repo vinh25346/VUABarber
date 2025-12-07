@@ -1,0 +1,1430 @@
+/* Thanh navbar tổng thể */
+.navbar {
+  background: linear-gradient(90deg, #ffffff, #f3f6ff);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+/* Khi cuộn xuống (nếu muốn thêm JS để gắn class "scrolled") */
+.navbar.scrolled {
+  background: linear-gradient(90deg, #0d6efd, #5b9bff);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+.navbar-brand img {
+  max-height: 100px;
+  height: auto;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-brand:hover img {
+  transform: scale(1.08);
+}
+
+/* Các mục menu */
+.navbar-nav .nav-link {
+  color: #333;
+  font-weight: 650;
+  margin-right: 20px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hiệu ứng gạch dưới mềm mại */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #0d6efd;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* Hover đổi màu nhẹ */
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+}
+
+/* Nút đăng nhập */
+.btn-outline-primary {
+  border-radius: 25px;
+  font-weight: 600;
+  padding: 6px 20px;
+  color: #0d6efd;
+  border: 2px solid #0d6efd;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 rgba(13, 110, 253, 0);
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(13, 110, 253, 0.5);
+  transform: translateY(-2px);
+}
+
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.6s ease;
+}
+
+.carousel-item img:hover {
+  transform: scale(1.02);
+}
+
+/* ======================= USER MENU (DROPDOWN) ======================= */
+.dropdown .btn-outline-primary {
+  border: none !important;
+  background: transparent !important;
+  color: #333 !important;
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  transition: all 0.3s ease;
+}
+
+.dropdown .btn-outline-primary:hover,
+.dropdown .btn-outline-primary:focus {
+  color: #007bff !important;
+  background: rgba(0, 123, 255, 0.08) !important;
+  box-shadow: none !important;
+}
+
+.dropdown-menu {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 8px 0;
+  min-width: 190px;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.dropdown-menu-end {
+  right: 0;
+  left: auto;
+}
+
+.dropdown-item {
+  font-size: 14px;
+  padding: 10px 18px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #007bff;
+}
+
+.dropdown-item.text-danger:hover {
+  background-color: #ffe8e8;
+  color: #dc3545 !important;
+}
+
+.dropdown-divider {
+  margin: 6px 0;
+}
+
+/* Hiệu ứng dropdown mở nhẹ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#heroCarousel {
+  width: 85%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#heroCarousel .carousel-inner {
+  transition: transform 0.02s ease;
+  cursor: grab;
+  user-select: none;
+}
+
+#heroCarousel .carousel-inner:active {
+  cursor: grabbing;
+}
+
+.footer {
+  background-color: #111;
+  color: #ddd;
+}
+
+.footer h5 {
+  color: #fff;
+}
+
+.footer a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #f0c14b;
+}
+
+.footer .social-icons a:hover {
+  transform: scale(1.1);
+}
+
+.footer .social-icons a {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.services-section {
+  padding: 60px 0;
+  background-color: #f9f9f9;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #ffcc00;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.service-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.service-card {
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.image-box {
+  position: relative;
+  overflow: hidden;
+  height: 220px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.service-card:hover .image-box img {
+  transform: scale(1.1);
+}
+
+.service-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.service-content h5 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 15px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.learn-more {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.learn-more:hover {
+  color: #007bff;
+}
+
+/* ====== SẢN PHẨM HOT ====== */
+.hot-products-section {
+  padding: 60px 0;
+  position: relative;
+}
+
+/* Tiêu đề Sản phẩm hot */
+.hot-products-section .section-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 10px; /* khoảng cách giữa thanh và chữ */
+}
+
+/* Dấu gạch đứng bên trái chữ */
+.hot-products-section .section-title::before {
+  content: "";
+  width: 4px;
+  height: 24px;
+  background-color: #0d6efd;
+  border-radius: 2px;
+}
+
+.hot-products-section .section-title::after {
+  content: none !important;
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: none !important;
+}
+
+.hot-products-section .view-all {
+  font-size: 15px;
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.hot-products-section .view-all:hover {
+  color: #d4af37;
+}
+
+/* Thanh sản phẩm trượt ngang */
+.hot-product-list {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.hot-product-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Thẻ sản phẩm */
+.product-card {
+  flex: 0 0 auto;
+  width: 220px;
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card h5 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+  margin: 12px 10px 4px;
+}
+
+.product-card .price {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+/* Nút điều hướng */
+.scroll-btn {
+  position: absolute;
+  top: 55%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.3s ease;
+}
+
+.scroll-btn:hover {
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.scroll-btn.left {
+  left: -10px;
+}
+
+.scroll-btn.right {
+  right: -10px;
+}
+
+.container-sanpham {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.header-sanpham {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.header-sanpham h2 {
+  color: #222;
+  font-weight: 700;
+  border-left: 4px solid #ffce00;
+  padding-left: 10px;
+}
+
+.btn-view-all {
+  text-decoration: none;
+  color: #ffce00;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-view-all:hover {
+  color: #222;
+}
+
+/* chỉ 1 hàng sản phẩm */
+.product-row {
+  display: flex;
+  gap: 20px;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+.product-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.product-row::-webkit-scrollbar-thumb {
+  background: #ffce00;
+  border-radius: 10px;
+}
+
+/* thẻ sản phẩm nhỏ gọn */
+.product-card {
+  min-width: 180px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  font-size: 14px;
+  color: #333;
+  margin: 8px 0 4px;
+}
+
+.price {
+  color: #ffce00;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ======================= AUTH MODAL ======================= */
+.auth-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.auth-modal.active {
+  display: flex;
+}
+
+.auth-modal::after {
+  content: "✕";
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ======================= AUTH CONTAINER ======================= */
+.auth-container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow-y: auto;
+  width: 960px;
+  max-width: 98%;
+  min-height: 650px;
+  max-height: 90vh;
+  transition: all 0.6s ease-in-out;
+}
+
+/* ======================= FORM ======================= */
+.form-container {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 2rem 3rem;
+  transition: all 0.6s ease-in-out;
+}
+
+.sign-in-container {
+  left: 0;
+  z-index: 2;
+}
+
+.sign-up-container {
+  left: 0;
+  opacity: 0;
+  z-index: 1;
+}
+
+.auth-container.right-panel-active .sign-in-container {
+  transform: translateX(100%);
+}
+
+.auth-container.right-panel-active .sign-up-container {
+  transform: translateX(100%);
+  opacity: 1;
+  z-index: 5;
+}
+
+/* ======================= OVERLAY ======================= */
+.overlay-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  transition: transform 0.6s ease-in-out;
+  overflow: hidden;
+  border-radius: 0 20px 20px 0;
+  z-index: 100;
+}
+
+.auth-container.right-panel-active .overlay-container {
+  transform: translateX(-100%);
+}
+
+.overlay {
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: #fff;
+  position: relative;
+  left: -100%;
+  height: 100%;
+  width: 200%;
+  transform: translateX(0);
+  transition: transform 0.6s ease-in-out;
+}
+
+.auth-container.right-panel-active .overlay {
+  transform: translateX(50%);
+}
+
+.overlay-panel {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 50%;
+  padding: 2rem 3rem;
+  height: 100%;
+  transition: all 0.6s ease-in-out;
+}
+
+.overlay-left {
+  transform: translateX(-20%);
+}
+
+.auth-container.right-panel-active .overlay-left {
+  transform: translateX(0);
+}
+
+.overlay-right {
+  right: 0;
+  transform: translateX(0);
+}
+
+.auth-container.right-panel-active .overlay-right {
+  transform: translateX(20%);
+}
+
+/* ======================= INPUT & BUTTON ======================= */
+input {
+  background: #f5f6fa;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin: 8px 0;
+  width: 100%;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+input:focus {
+  box-shadow: 0 0 0 2px #007bff30;
+}
+
+/* Group chứa mật khẩu + icon con mắt */
+.password-group {
+  position: relative;
+  width: 100%;
+}
+
+.password-group input {
+  padding-right: 40px;
+}
+
+.show-pass {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+  cursor: pointer;
+  font-size: 18px;
+  user-select: none;
+}
+
+.show-pass:hover {
+  color: #007bff;
+}
+
+.btn-primary-modern {
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 50px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-modern:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0056d2, #0098c2);
+}
+
+/* ======================= SOCIAL ======================= */
+.social-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social {
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #555;
+  background: #f1f1f1;
+  transition: all 0.3s;
+}
+
+.social:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+/* ======================= DIVIDER ======================= */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #aaa;
+  text-transform: uppercase;
+  font-size: 12px;
+  margin: 20px 0;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+  margin: 0 10px;
+}
+
+/* ======================= GHOST BUTTON ======================= */
+.ghost {
+  background-color: transparent;
+  border: 2px solid #fff;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 40px;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.ghost:hover {
+  background-color: #fff;
+  color: #007bff;
+}
+
+/* ======================= LINK QUÊN MẬT KHẨU ======================= */
+a.small {
+  color: #007bff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+a.small:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   CSS cho trang Chi tiết Dịch vụ
+   ============================== */
+
+.service-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.service-header h2 {
+  font-weight: 900;
+  font-size: 2.3rem;
+  color: #0d2c54; /* xanh đậm sang trọng */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  display: inline-block;
+}
+
+.service-header h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ffb703; /* vàng ánh kim */
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.service-header p {
+  color: #555;
+  font-size: 1.05rem;
+  margin-top: 15px;
+  font-weight: 400;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==============================
+   CARD DỊCH VỤ
+   ============================== */
+.service-card {
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.service-card h5 {
+  color: #002b5c;
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 0.9rem;
+}
+
+/* ==============================
+   NÚT CHI TIẾT
+   ============================== */
+.btn-detail {
+  background-color: transparent;
+  border: 1px solid #003366;
+  color: #003366;
+  font-weight: 600;
+  transition: 0.3s;
+  border-radius: 30px;
+}
+
+.btn-detail:hover {
+  background-color: #003366;
+  color: #fff;
+}
+
+/* ==============================
+   NÚT ĐẶT LỊCH NGAY (TO Ở DƯỚI)
+   ============================== */
+.btn-book-now {
+  background: linear-gradient(90deg, #003366, #0055aa);
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  padding: 16px 70px;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 51, 102, 0.25);
+}
+
+.btn-book-now:hover {
+  background: linear-gradient(90deg, #004080, #0066cc);
+  color: #fff; /* ✅ giữ màu chữ trắng khi hover */
+  box-shadow: 0 8px 25px rgba(0, 102, 204, 0.4);
+  transform: translateY(-3px);
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.7); /* ✨ hiệu ứng sáng nhẹ cho chữ */
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+@media (max-width: 768px) {
+  .service-header h2 {
+    font-size: 1.8rem;
+  }
+  .service-header p {
+    font-size: 0.95rem;
+  }
+  .btn-book-now {
+    width: 100%;
+    font-size: 1.2rem;
+  }
+  .service-card img {
+    height: 180px;
+  }
+}
+
+.list-group-item {
+  font-size: 1rem;
+  background: #fff;
+  border: none;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s ease;
+}
+
+.list-group-item:hover {
+  background: #f7faff;
+}
+
+.btn-book-now {
+  background: linear-gradient(45deg, #007bff, #00bfff);
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50px;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+}
+.btn-book-now:hover {
+  background: linear-gradient(45deg, #0056b3, #0088cc);
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   POPUP ĐẶT LỊCH — CHỈ ÁP DỤNG CHO .booking-popup-wrapper
+   =========================== */
+.booking-popup-wrapper .booking-popup {
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #fff;
+  animation: popupFade 0.4s ease-in-out;
+}
+
+/* Header */
+.booking-popup-wrapper .booking-header {
+  background: linear-gradient(135deg, #0d6efd, #00bfff);
+  padding: 18px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+}
+
+/* Input & textarea */
+.booking-popup-wrapper .booking-input {
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px;
+  transition: all 0.25s;
+}
+
+.booking-popup-wrapper .booking-input:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.2);
+}
+
+/* Service cards */
+.booking-popup-wrapper .service-list {
+  max-height: 250px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 5px;
+}
+
+.booking-popup-wrapper .service-card {
+  background: #f8fbff;
+  border-radius: 12px;
+  padding: 12px 15px;
+  border: 1px solid #e1ebf8;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.booking-popup-wrapper .service-card:hover {
+  background: #eaf4ff;
+  border-color: #bcdcff;
+  transform: translateY(-2px);
+}
+
+.booking-popup-wrapper .service-check {
+  transform: scale(1.2);
+}
+
+/* Tổng tiền */
+.booking-popup-wrapper .total-section {
+  background: #f1f8ff;
+  border-radius: 12px;
+  padding: 10px 20px;
+  border: 1px solid #d9ebff;
+}
+
+/* Button */
+.booking-popup-wrapper .btn-book {
+  background: linear-gradient(135deg, #0d6efd, #00bfff);
+  color: white;
+  border: none;
+  font-size: 1.1rem;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+
+.booking-popup-wrapper .btn-book:hover {
+  background: linear-gradient(135deg, #007bff, #00a0e0);
+  transform: scale(1.03);
+}
+
+/* Scrollbar */
+.booking-popup-wrapper .service-list::-webkit-scrollbar {
+  width: 6px;
+}
+.booking-popup-wrapper .service-list::-webkit-scrollbar-thumb {
+  background-color: #0d6efd;
+  border-radius: 6px;
+}
+
+/* Hiệu ứng mở popup */
+@keyframes popupFade {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ====== GRID DỊCH VỤ 2 CỘT ====== */
+.booking-popup-wrapper .service-list .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.booking-popup-wrapper .service-list .col-md-6 {
+  display: flex;
+  justify-content: center;
+}
+
+.booking-popup-wrapper .service-card {
+  width: 100%;
+  background: #f8fbff;
+  border-radius: 12px;
+  padding: 12px 15px;
+  border: 1px solid #e1ebf8;
+  transition: all 0.3s ease;
+}
+
+.booking-popup-wrapper .service-card:hover {
+  background: #eaf4ff;
+  border-color: #bcdcff;
+  transform: translateY(-2px);
+}
+
+/* ======= TRANG THÀNH CÔNG & THẤT BẠI ======= */
+.card {
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(13, 110, 253, 0.15);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0d6efd, #00bfff);
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #007bff, #0098e0);
+  transform: scale(1.03);
+}
+
+/* ===== 🌊 SHOP PAGE STYLE (Trắng - Xanh Nước Biển) ===== */
+
+.shop-section {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.4s ease-in;
+}
+
+.shop-section h3.section-title {
+  color: #0d6efd;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 🔍 Thanh lọc & tìm kiếm */
+.shop-section form {
+  background: #f8f9fa;
+  border-radius: 50px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 6px rgba(13, 110, 253, 0.05);
+}
+
+.shop-section form input,
+.shop-section form select {
+  border-radius: 25px;
+  border: 1px solid #dee2e6;
+  padding: 6px 15px;
+  transition: 0.3s;
+}
+
+.shop-section form input:focus,
+.shop-section form select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+.shop-section form .btn-warning {
+  border-radius: 25px;
+  background: #0d6efd;
+  border: none;
+  color: white;
+  transition: 0.3s;
+  padding: 7px 18px;
+}
+.shop-section form .btn-warning:hover {
+  background: #084298;
+}
+
+/* 🛍️ CARD SẢN PHẨM */
+.product-card {
+  border: none;
+  border-radius: 16px;
+  background: #fff;
+  padding: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(13, 110, 253, 0.25);
+}
+
+.product-card img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-card h6 {
+  color: #0d6efd;
+  font-weight: 600;
+  margin-top: 12px;
+  min-height: 45px;
+}
+
+.product-card .price {
+  font-size: 15px;
+  color: #0d6efd;
+  font-weight: bold;
+}
+
+.product-card p.text-muted {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+/* 💎 HIỆU ỨNG HOVER */
+.product-card::after {
+  content: "";
+  position: absolute;
+  top: -60%;
+  left: -60%;
+  width: 220%;
+  height: 220%;
+  background: radial-gradient(
+    circle at center,
+    rgba(13, 110, 253, 0.1) 0%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.product-card:hover::after {
+  opacity: 1;
+}
+
+/* 🔢 PHÂN TRANG */
+.pagination .page-link {
+  border-radius: 50% !important;
+  margin: 0 5px;
+  color: #0d6efd;
+  border: 1px solid #0d6efd;
+  transition: 0.2s;
+}
+.pagination .page-item.active .page-link {
+  background: #0d6efd;
+  border-color: #0d6efd;
+  color: #fff;
+}
+.pagination .page-link:hover {
+  background: #0d6efd;
+  color: white;
+  border-color: #0d6efd;
+}
+
+/* ✨ Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .shop-section form {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .shop-section form input,
+  .shop-section form select,
+  .shop-section form button {
+    width: 100% !important;
+  }
+  .product-card img {
+    height: 150px;
+  }
+}
+.section-title::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* --- Chi tiết sản phẩm --- */
+.product-detail {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.product-detail h2 {
+  color: #003f88; /* xanh nước biển đậm */
+  font-weight: 700;
+}
+
+.product-detail p {
+  color: #444;
+}
+
+.product-detail .price {
+  color: #007bff; /* xanh sáng */
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.product-detail .text-success {
+  color: #008e7a !important;
+}
+.product-detail .text-danger {
+  color: #d62828 !important;
+}
+
+/* --- Chọn số lượng --- */
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quantity-selector button {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #007bff;
+  background: #fff;
+  color: #007bff;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.quantity-selector button:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.quantity-selector input {
+  width: 70px;
+  height: 40px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: #003f88;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+}
+
+/* --- Nút hành động --- */
+.btn-primary {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.25);
+  transition: all 0.25s ease;
+}
+.btn-primary:hover {
+  background-color: #005ecb;
+  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background-color: #00b4d8;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 180, 216, 0.25);
+  transition: all 0.25s ease;
+}
+.btn-success:hover {
+  background-color: #0077b6;
+  box-shadow: 0 6px 16px rgba(0, 180, 216, 0.35);
+  transform: translateY(-2px);
+}
+
+/* --- Sản phẩm liên quan --- */
+.related-card {
+  background: #fff;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.related-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 123, 255, 0.2);
+}
+.related-card h6 {
+  color: #003f88;
+  font-weight: 600;
+}
+.related-card p {
+  color: #007bff;
+  font-weight: 700;
+}
+
+/* 🔹 Ẩn nút mũi tên tăng/giảm mặc định của input number */
+.quantity-selector input::-webkit-outer-spin-button,
+.quantity-selector input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* 🔹 Khung quyền lợi & hotline */
+.product-benefits {
+  margin-top: 30px;
+}
+
+.product-benefits .benefit-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.product-benefits .benefit-box:hover {
+  background-color: #f8faff;
+  box-shadow: 0 2px 6px rgba(13, 110, 253, 0.15);
+}
+
+.product-benefits .benefit-box i {
+  font-size: 1.3rem;
+  color: #0d6efd;
+}
+
+.product-benefits .benefit-box span {
+  font-weight: 500;
+  color: #333;
+}
+
+/* 🔹 Hotline */
+.hotline-box {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background-color: #fff;
+  padding: 12px 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.hotline-box i {
+  color: #0d6efd;
+  font-size: 1.4rem;
+}
+
+.hotline-box .hotline-number {
+  font-size: 1.4rem;
+  color: #e63946;
+  font-weight: 700;
+}

@@ -1,0 +1,8 @@
+{
+    "require": {
+        "google/apiclient": "2.13",
+        "facebook/graph-sdk": "5.0",
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

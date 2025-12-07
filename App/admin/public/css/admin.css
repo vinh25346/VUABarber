@@ -1,0 +1,42 @@
+body {
+  background: #f2f7ff;
+  font-family: "Poppins", sans-serif;
+}
+
+.admin-header {
+  background: #0a8aff;
+  padding: 15px 25px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.admin-layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  background: #0f243e;
+  height: calc(100vh - 60px);
+  color: white;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 18px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.sidebar a:hover {
+  background: #0a8aff;
+  transition: 0.2s;
+}
+
+.content {
+  flex: 1;
+  padding: 25px;
+}
